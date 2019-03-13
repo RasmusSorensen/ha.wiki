@@ -8,5 +8,10 @@ Home Assistant har kompenentet til Xiaomi Mi Robot Vacuum
 *    host: 192.168.1.2
 *    token: YOUR_TOKEN
 
+https://www.home-assistant.io/components/vacuum.xiaomi_miio
+
+https://www.syncios.com/android/how-to-debug-huawei-ascend-phone.html
+
+https://sqlitebrowser.org/dl/
 
 
