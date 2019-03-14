@@ -1,5 +1,4 @@
 ### **[Home](https://github.com/RasmusSorensen/ha/wiki)**
-
 ***
 
 ### **HOME**
