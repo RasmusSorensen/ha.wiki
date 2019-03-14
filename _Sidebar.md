@@ -1,11 +1,16 @@
-### **[Home](https://github.com/RasmusSorensen/ha/wiki)**
-***
+## **[Home](https://github.com/RasmusSorensen/ha/wiki)**
 
-### **HOME**
+## **Basics**
 
-***
+## **HOME**
 
-### **HOME**
+## **Basics**
+
+## **HOME**
+
+## **Basics**
+
+## **HOME**
 
 ***
 
