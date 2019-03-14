@@ -12,6 +12,7 @@
 ## **Guides**
 * [Home Assistant Installation](https://github.com/RasmusSorensen/ha/wiki/Guide-InstallHA)
 * [Lovelace setup](https://github.com/RasmusSorensen/ha/wiki/Guide-Lovelace)
+### Sensors
 * [Lovelace setup](https://github.com/RasmusSorensen/ha/wiki/Guide-Lovelace)
 * [Lovelace setup](https://github.com/RasmusSorensen/ha/wiki/Guide-Lovelace)
 
